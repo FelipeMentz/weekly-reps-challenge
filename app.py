@@ -145,8 +145,11 @@ def evaluate_week_status(weekly_df, config):
 # PAGE SETUP
 # -----------------------------
 st.set_page_config(page_title="Weekly Reps Challenge")
-st.title("1000 CHALLENGE")
-st.write("400 Squats, 300 Push-Ups, 200 Dips, and 100 Pull-Ups WEEKLY is what it takes to turn boys into men!")
+st.title("1500 CHALLENGE")
+st.write("100 Pull-Ups, 200 Dips, 300 Push-Ups, 400 Squats and 500 Complimentary Reps WEEKLY"
+         "\n You can join the movement or keep watching us sitting on your ass :3")
+
+
 
 # -----------------------------
 # FORM
@@ -246,7 +249,3 @@ with col_left:
 
 with col_right:
     render_person_week("Kaden", weekly_exercise_reps, current_week)
-
-
-
-
