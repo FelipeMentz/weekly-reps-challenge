@@ -8,30 +8,30 @@ challenge_timezone = ZoneInfo("America/Chicago")
 MODE = "prod"   # change to "prod" when deploying
 
 CHALLENGE_CONFIG = {
-    "complimentary": {
-        "display_name": "Complimentary",
-        "weekly_target": 500,
-        "order": 5,
-    },
-    "squat": {
-        "display_name": "Squat",
-        "weekly_target": 400,
-        "order": 4,
-    },
-    "push-up": {
-        "display_name": "Push-up",
-        "weekly_target": 300,
-        "order": 3,
+    "pull-up": {
+        "display_name": "Pull-up",
+        "weekly_target": 100,
+        "order": 1,
     },
     "dip": {
         "display_name": "Dip",
         "weekly_target": 200,
         "order": 2,
     },
-    "pull-up": {
-        "display_name": "Pull-up",
-        "weekly_target": 100,
-        "order": 1,
+    "push-up": {
+        "display_name": "Push-up",
+        "weekly_target": 300,
+        "order": 3,
+    },
+    "squat": {
+        "display_name": "Squat",
+        "weekly_target": 400,
+        "order": 4,
+    },
+    "complimentary": {
+        "display_name": "Complimentary",
+        "weekly_target": 500,
+        "order": 5,
     },
 }
 
