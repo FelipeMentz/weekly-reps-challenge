@@ -5,7 +5,7 @@ from zoneinfo import ZoneInfo
 
 challenge_timezone = ZoneInfo("America/Chicago")
 
-MODE = "dev"   # change to "prod" when deploying
+MODE = "prod"   # change to "prod" when deploying
 
 CHALLENGE_CONFIG = {
     "complimentary": {
