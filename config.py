@@ -11,12 +11,12 @@ CHALLENGE_CONFIG = {
     "complimentary": {
         "display_name": "Complimentary",
         "weekly_target": 500,
-        "order": 1,
+        "order": 5,
     },
     "squat": {
         "display_name": "Squat",
         "weekly_target": 400,
-        "order": 2,
+        "order": 4,
     },
     "push-up": {
         "display_name": "Push-up",
@@ -26,12 +26,12 @@ CHALLENGE_CONFIG = {
     "dip": {
         "display_name": "Dip",
         "weekly_target": 200,
-        "order": 4,
+        "order": 2,
     },
     "pull-up": {
         "display_name": "Pull-up",
         "weekly_target": 100,
-        "order": 5,
+        "order": 1,
     },
 }
 
