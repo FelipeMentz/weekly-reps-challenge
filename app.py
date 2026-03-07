@@ -146,7 +146,7 @@ def evaluate_week_status(weekly_df, config):
 # -----------------------------
 st.set_page_config(page_title="Weekly Reps Challenge")
 st.title("1500 CHALLENGE")
-st.write("100 Pull-Ups, 200 Dips, 300 Push-Ups, 400 Squats and 500 Complimentary Reps WEEKLY \n\n You can join the movement or keep watching us sitting on your ass :3")
+st.write("100 Pull-Ups, 200 Dips, 300 Push-Ups, 400 Squats and 500 Complimentary Reps WEEKLY \n\n You can join the movement or keep watching us from the couch sitting on your ass :3")
 
 
 
